@@ -17,3 +17,7 @@ Untuk bisa mengakses URL resource tertentu, `access token` ini harus diikutkan k
 ```
 Authorization: Bearer $access_token / sebagai contoh `$access_token = 123456`
 ````
+
+### Content-Type
+
+Pastikan selalu mengirim dan menerima menggunakan `Content-Type: application/json`
