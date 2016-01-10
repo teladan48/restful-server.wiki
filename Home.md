@@ -1,8 +1,8 @@
-## General
+### General
 
 1. User Register/Login
 2. [Request Authorization](Request Authorization)
 
-## Resources
+### Resources
 
-1. [Event](Resource Event)
+1. [Resource Event](Resource Event)
