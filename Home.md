@@ -5,4 +5,5 @@
 
 ### Resources
 
-1. [Resource Event](Resource Event)
+1. [Resource User](Resource User)
+2. [Resource Event](Resource Event)
