@@ -25,9 +25,10 @@ Authorization: Bearer 123456
 Cache-Control: no-cache
 ```
 
-### Content-Type
+### Content-Type & Cache Control
 
 Pastikan selalu mengirim dan menerima menggunakan:
 ```
 Content-Type: application/json
+Cache-Control: no-cache
 ```
