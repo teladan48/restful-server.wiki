@@ -17,6 +17,13 @@ Untuk bisa mengakses URL resource tertentu, `access token` ini harus diikutkan k
 ```
 Authorization: Bearer $access_token / sebagai contoh `$access_token = 123456`
 ````
+```
+GET /users HTTP/1.1
+Host: localhost:8000
+Content-Type: application/json
+Authorization: Bearer 123456
+Cache-Control: no-cache
+```
 
 ### Content-Type
 
