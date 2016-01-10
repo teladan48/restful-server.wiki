@@ -20,4 +20,7 @@ Authorization: Bearer $access_token / sebagai contoh `$access_token = 123456`
 
 ### Content-Type
 
-Pastikan selalu mengirim dan menerima menggunakan `Content-Type: application/json`
+Pastikan selalu mengirim dan menerima menggunakan:
+```
+Content-Type: application/json
+```
