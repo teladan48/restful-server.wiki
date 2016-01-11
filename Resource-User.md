@@ -18,8 +18,6 @@
       "id": 1,
       "name": "Test User",
       "email": "test@teladan07.org",
-      "location_lat": "12",
-      "location_long": "11",
       "created_at": "2016-01-10 15:31:10",
       "updated_at": "2016-01-10 15:31:10"
     },
@@ -38,8 +36,6 @@
   "id": 1,
   "name": "Test User",
   "email": "test@teladan07.org",
-  "location_lat": "12",
-  "location_long": "11",
   "created_at": "2016-01-10 15:31:10",
   "updated_at": "2016-01-10 15:31:10"
 }
