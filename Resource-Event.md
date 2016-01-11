@@ -23,14 +23,7 @@
       "location": "8974 Cora Highway\nEast Isaias, CO 85626",
       "created_at": "2016-01-10 12:08:21",
       "updated_at": "2016-01-10 12:08:21",
-      "user": {
-        "id": 2,
-        "name": "Princess Ritchie",
-        "email": "ankunding.ruth@hotmail.com",
-        "location": null,
-        "created_at": "2016-01-10 12:08:21",
-        "updated_at": "2016-01-10 12:08:21"
-      }
+      "user": <User model>
     },
 
     ...
@@ -53,14 +46,7 @@
     "location": "8974 Cora Highway\nEast Isaias, CO 85626",
     "created_at": "2016-01-10 12:08:21",
     "updated_at": "2016-01-10 12:08:21",
-    "user": {
-        "id": 2,
-        "name": "Princess Ritchie",
-        "email": "ankunding.ruth@hotmail.com",
-        "location": null,
-        "created_at": "2016-01-10 12:08:21",
-        "updated_at": "2016-01-10 12:08:21"
-    }
+    "user": <User model>
 }
 ```
 
@@ -89,14 +75,7 @@
   "updated_at": "2016-01-10 12:39:45",
   "created_at": "2016-01-10 12:39:45",
   "id": 41,
-  "user": {
-    "id": 1,
-    "name": "Test User",
-    "email": "test@teladan07.org",
-    "location": null,
-    "created_at": "2016-01-10 12:08:19",
-    "updated_at": "2016-01-10 12:08:19"
-  }
+  "user": <User model>
 }
 ```
 
@@ -126,14 +105,7 @@
   "updated_at": "2016-01-10 12:39:45",
   "created_at": "2016-01-10 12:39:45",
   "id": 41,
-  "user": {
-    "id": 1,
-    "name": "Test User",
-    "email": "test@teladan07.org",
-    "location": null,
-    "created_at": "2016-01-10 12:08:19",
-    "updated_at": "2016-01-10 12:08:19"
-  }
+  "user": <User model>
 }
 ```
 
