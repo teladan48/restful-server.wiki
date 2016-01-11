@@ -6,4 +6,5 @@
 ### Resources
 
 1. [Resource User](Resource User)
-2. [Resource Event](Resource Event)
+2. [Resource User Location](Resource User Location)
+3. [Resource Event](Resource Event)
